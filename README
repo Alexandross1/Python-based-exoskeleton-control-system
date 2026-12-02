@@ -1,1 +1,18 @@
-This is a project created as part of my engineering thesis
+**Lower Limb Exoskeleton Control System**
+
+*Project Overview*
+
+This is a project created as part of my engineering thesis. 
+The project focuses on developing a control system for a lower limb exoskeleton, using EMG signals to determine muscle activity and control knee joint movement.
+
+*Implemented Features*
+
+- EMG Data Processing: Loaded and analyzed EMG datasets containing muscle activity recordings and knee joint angle measurements.
+
+- Signal Preprocessing: Implemented signal normalization, Butterworth high-pass filtering and moving average smoothing to improve signal clarity and identify muscle activation patterns.
+
+- EMG-Based Control Algorithm: Developed a Python-based control algorithm that determines exoskeleton movement based on detected muscle activity.
+
+- Exoskeleton Controller: Implemented an ExoskeletonController class to manage current and target knee joint angles and control joint movement.
+
+- Joint Angle Extraction: Developed an algorithm to adjust knee joint angles based on muscle activation, incorporating trajectory smoothing for smoother movement.
